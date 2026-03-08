@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather Song Finder</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>Weather Song Finder</h1>
+    <p class="subtitle">Enter your address to get live weather and a Spotify song that fits the vibe.</p>
+
+    <form id="weather-form" class="card">
+      <label for="address">Address</label>
+      <input id="address" name="address" type="text" placeholder="e.g., 1600 Amphitheatre Parkway, Mountain View" required />
+      <button type="submit" id="submit-btn">Get Weather + Song</button>
+    </form>
+
+    <section id="result" class="card hidden" aria-live="polite">
+      <h2 id="location-name"></h2>
+      <p id="weather-summary"></p>
+      <p id="weather-extra"></p>
+
+      <div class="song-block">
+        <h3>Suggested Song</h3>
+        <p id="song-title"></p>
+        <a id="spotify-link" href="#" target="_blank" rel="noopener noreferrer">Listen on Spotify</a>
+      </div>
+    </section>
+
+    <p id="error" class="error" aria-live="assertive"></p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
